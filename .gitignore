@@ -12,11 +12,8 @@
 *.pdb
 
 # Office temporary files
-~$*.xlsx
 ~$*.pptx
-*.xlsx
 *.pptx
-!RunExcelApp.xlsx
 !RunPowerPointApp.pptx
 
 # User-specific files
