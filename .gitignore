@@ -1,0 +1,41 @@
+﻿# PowerShell temporary files
+*.ps1~
+*.psm1~
+*.psd1~
+*.pssproj
+*.user
+*.suo
+
+# Compiled code
+*.exe
+*.dll
+*.pdb
+
+# Office temporary files
+~$*.xlsx
+~$*.pptx
+*.xlsx
+*.pptx
+!RunExcelApp.xlsx
+!RunPowerPointApp.pptx
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+build/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio files
+.vs/
+*.csproj.user
+*.vcxproj.filters
+*.sln
+*.csproj
+!*.ps1
